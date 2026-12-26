@@ -34,3 +34,12 @@ screenshots/
 *.exe
 *.dll
 *.pth
+
+# Documentation captures approved for publication.
+!/docs/demo/01-overview.png
+!/docs/demo/02-search.png
+!/docs/demo/03-deadlines.png
+!/docs/demo/04-rename.png
+!/docs/demo/05-batch-confirm.png
+!/docs/demo/06-batch-progress.png
+!/docs/demo/07-batch-result.png
